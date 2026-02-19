@@ -3,7 +3,7 @@ Naklonujte si repozitář:
 
 git clone https://github.com/Lnevrela/SDC.git
 
-Otevřete projekt ve vašem IDE.
+Otevřete projekt ve vašem IDE jako maven projekt a nastavte SDK na verzi 21+. 
 
 Před spuštěním je potřeba nastavit argument, který obsahuje cestu k .xlsx souboru.
 
